@@ -11,8 +11,8 @@ import Alamofire
 
 open class Paybook {
     
-    open static var api_key = "[your_API_key]"
-    static let baseURLString = "https://sync.paybook.com/v1/"
+    public static var api_key = "[your_API_key]"
+    static let baseURLString = "https://opendata-api.syncfy.com/v1/"
     
     
     public init(){
@@ -57,7 +57,8 @@ open class Paybook {
         case "GET" :
            
             
-            Alamofire.request(url, method: .get, parameters: data, encoding: JSONEncoding.default , headers: headers).responseJSON { response in
+            // iOS 13 and later reject a GET request with a body.
+            Alamofire.request(url, method: .get, parameters: data, encoding: URLEncoding.default, headers: headers).responseJSON { response in
                 switch response.result {
                 case .success(let value):
                     

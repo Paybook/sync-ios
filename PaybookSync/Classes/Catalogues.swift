@@ -136,7 +136,7 @@ open class Catalogues : Paybook {
     
     open class func get_account_types(_ session: Session?, id_user: String?,completionHandler: (([Account_type]?, PaybookError?) -> ())?){
         
-        let url = "https://sync.paybook.com/v1/catalogues/account_types"
+        let url = "https://opendata-api.syncfy.com/v1/catalogues/account_types"
         var data = [String: AnyObject]()
         
         if session == nil && id_user == nil{
@@ -197,7 +197,7 @@ open class Catalogues : Paybook {
     
     open class func get_account_types(_ session: Session?, id_user: String?,options: [String:AnyObject],completionHandler: (([Account_type]?, PaybookError?) -> ())?){
         
-        let url = "https://sync.paybook.com/v1/catalogues/account_types"
+        let url = "https://opendata-api.syncfy.com/v1/catalogues/account_types"
         var data = [String: AnyObject]()
         
         if session == nil && id_user == nil{
@@ -271,7 +271,7 @@ open class Catalogues : Paybook {
      */
     open class func get_attachment_types(_ session: Session?, id_user: String?,completionHandler: (([Attachment_type]?, PaybookError?) -> ())?){
         
-        let url = "https://sync.paybook.com/v1/catalogues/attachment_types"
+        let url = "https://opendata-api.syncfy.com/v1/catalogues/attachment_types"
         var data = [String: AnyObject]()
         
         if session == nil && id_user == nil{
@@ -331,7 +331,7 @@ open class Catalogues : Paybook {
     
     open class func get_attachment_types(_ session: Session?, id_user: String?, options: [String:AnyObject],completionHandler: (([Attachment_type]?, PaybookError?) -> ())?){
         
-        let url = "https://sync.paybook.com/v1/catalogues/attachment_types"
+        let url = "https://opendata-api.syncfy.com/v1/catalogues/attachment_types"
         var data = [String: AnyObject]()
         
         if session == nil && id_user == nil{
@@ -406,7 +406,7 @@ open class Catalogues : Paybook {
     open class func get_countries(_ session: Session?, id_user: String?,completionHandler: (([Country]?, PaybookError?) -> ())?){
         
         
-        let url = "https://sync.paybook.com/v1/catalogues/countries"
+        let url = "https://opendata-api.syncfy.com/v1/catalogues/countries"
         var data = [String: AnyObject]()
         
         if session == nil && id_user == nil{
@@ -465,7 +465,7 @@ open class Catalogues : Paybook {
     open class func get_countries(_ session: Session?, id_user: String?, options: [String:AnyObject],completionHandler: (([Country]?, PaybookError?) -> ())?){
         
         
-        let url = "https://sync.paybook.com/v1/catalogues/countries"
+        let url = "https://opendata-api.syncfy.com/v1/catalogues/countries"
         var data = [String: AnyObject]()
         
         if session == nil && id_user == nil{
@@ -538,7 +538,7 @@ open class Catalogues : Paybook {
     open class func get_sites(_ session: Session?, id_user: String?,is_test: Bool?,completionHandler: (([Site]?, PaybookError?) -> ())?){
         
         
-        let url = "https://sync.paybook.com/v1/catalogues/sites"
+        let url = "https://opendata-api.syncfy.com/v1/catalogues/sites"
         var data = [String: AnyObject]()
         
         
@@ -603,7 +603,7 @@ open class Catalogues : Paybook {
     open class func get_sites(_ session: Session?, id_user: String?,is_test: Bool?,options: [String:AnyObject],completionHandler: (([Site]?, PaybookError?) -> ())?){
         
         
-        let url = "https://sync.paybook.com/v1/catalogues/sites"
+        let url = "https://opendata-api.syncfy.com/v1/catalogues/sites"
         var data = [String: AnyObject]()
         
         
@@ -681,7 +681,7 @@ open class Catalogues : Paybook {
     open class func get_site_organizations(_ session: Session?, id_user: String?,completionHandler: (([Site_organization]?, PaybookError?) -> ())?){
         
         
-        let url = "https://sync.paybook.com/v1/catalogues/site_organizations"
+        let url = "https://opendata-api.syncfy.com/v1/catalogues/site_organizations"
         var data = [String: AnyObject]()
         
         if session == nil && id_user == nil{
@@ -751,7 +751,7 @@ open class Catalogues : Paybook {
     open class func get_site_organizations(_ session: Session?, id_user: String?, options: [String:AnyObject],completionHandler: (([Site_organization]?, PaybookError?) -> ())?){
         
         
-        let url = "https://sync.paybook.com/v1/catalogues/site_organizations"
+        let url = "https://opendata-api.syncfy.com/v1/catalogues/site_organizations"
         var data = [String: AnyObject]()
         
         if session == nil && id_user == nil{

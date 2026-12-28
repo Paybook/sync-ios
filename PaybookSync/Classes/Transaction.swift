@@ -62,7 +62,7 @@ open class Transaction : Paybook {
     
     open class func get_count( _ session : Session?,id_user : String? , completionHandler: ((Int?, PaybookError?) -> ())?){
         
-        let url = "https://sync.paybook.com/v1/transactions/count"
+        let url = "https://opendata-api.syncfy.com/v1/transactions/count"
         var data = [String: AnyObject]()
         
         if session == nil && id_user == nil{
@@ -117,7 +117,7 @@ open class Transaction : Paybook {
     open class func get(_ session: Session?,id_user: String?, completionHandler: (([Transaction]?, PaybookError?) -> ())?){
         
         
-        let url = "https://sync.paybook.com/v1/transactions"
+        let url = "https://opendata-api.syncfy.com/v1/transactions"
         var data = [String: AnyObject]()
         
         if session == nil && id_user == nil{
@@ -167,7 +167,7 @@ open class Transaction : Paybook {
     open class func get(_ session: Session?,id_user: String?, options: [String:AnyObject],completionHandler: (([Transaction]?, PaybookError?) -> ())?){
         
         
-        let url = "https://sync.paybook.com/v1/transactions"
+        let url = "https://opendata-api.syncfy.com/v1/transactions"
         var data = [String: AnyObject]()
         
         if session == nil && id_user == nil{

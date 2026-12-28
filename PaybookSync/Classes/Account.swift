@@ -32,7 +32,6 @@ open class Account : Paybook {
     convenience init (dict: NSDictionary){
         self.init()
         
-        print("Dict: ",dict["id_credential"] as? String)
         
         self.id_account = dict["id_account"] as? String
         self.id_external = dict["id_external"] as? String
@@ -74,7 +73,7 @@ open class Account : Paybook {
     
     open class func get(_ session: Session?,id_user: String?, completionHandler: (([Account]?, PaybookError?) -> ())?){
         
-        let url = "https://sync.paybook.com/v1/accounts"
+        let url = "https://opendata-api.syncfy.com/v1/accounts"
         var data = [String: AnyObject]()
         
         if session == nil && id_user == nil{
@@ -146,7 +145,7 @@ open class Account : Paybook {
     
     open class func get(_ session: Session?,id_user: String?,options: [String:AnyObject],completionHandler: (([Account]?, PaybookError?) -> ())?){
         
-        let url = "https://sync.paybook.com/v1/accounts"
+        let url = "https://opendata-api.syncfy.com/v1/accounts"
         var data = [String: AnyObject]()
         
         if session == nil && id_user == nil{
