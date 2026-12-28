@@ -59,7 +59,7 @@ open class User : Paybook {
         if id_user != nil {
             // Create user in API
             
-            let url = "https://sync.paybook.com/v1/users/\(id_user!)"
+            let url = "https://opendata-api.syncfy.com/v1/users/\(id_user!)"
             
             Paybook.call("GET", endpoint: url, parameters: nil,authenticate: nil, completionHandler: {
                 response, error in
@@ -99,7 +99,7 @@ open class User : Paybook {
                 "name" : username
             ]
             
-            let url = "https://sync.paybook.com/v1/users"
+            let url = "https://opendata-api.syncfy.com/v1/users"
             
             Paybook.call("POST", endpoint: url, parameters: data as [String : AnyObject]?,authenticate: nil, completionHandler: {
                 response, error in
@@ -154,7 +154,7 @@ open class User : Paybook {
         if id_user != nil {
             // Create user in API
             
-            let url = "https://sync.paybook.com/v1/users/\(id_user!)"
+            let url = "https://opendata-api.syncfy.com/v1/users/\(id_user!)"
             
             Paybook.call("GET", endpoint: url, parameters: nil,authenticate: nil, completionHandler: {
                 response, error in
@@ -204,7 +204,7 @@ open class User : Paybook {
                 ]
             }
             
-            let url = "https://sync.paybook.com/v1/users"
+            let url = "https://opendata-api.syncfy.com/v1/users"
             
             Paybook.call("POST", endpoint: url, parameters: data,authenticate: nil, completionHandler: {
                 response, error in
@@ -256,11 +256,10 @@ open class User : Paybook {
     
     open class func get(_ completionHandler: (([User]?, PaybookError?) -> ())?) {//-> [User]?{
  
-        let url = "https://sync.paybook.com/v1/users"
+        let url = "https://opendata-api.syncfy.com/v1/users"
         
         self.call("GET", endpoint: url, parameters: nil,authenticate: nil, completionHandler: {
             response, error in
-            print("response",response,"error",error)
             if response != nil {
                 var usersArray = [User]()
                 
@@ -299,7 +298,7 @@ open class User : Paybook {
         
         
         
-        let url = "https://sync.paybook.com/v1/users/\(id_user)"
+        let url = "https://opendata-api.syncfy.com/v1/users/\(id_user)"
         
         self.call("DELETE", endpoint: url, parameters: nil,authenticate: nil, completionHandler: {
             response, error in

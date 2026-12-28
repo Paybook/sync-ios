@@ -40,7 +40,7 @@ open class Credentials : Paybook {
         self.id_site_organization_type = credentials["id_site_organization_type"] as? String
         // Create user in API
         
-        let url = "https://sync.paybook.com/v1/credentials"
+        let url = "https://opendata-api.syncfy.com/v1/credentials/pulls"
 
         var data = [String: AnyObject]()
         
@@ -247,7 +247,7 @@ open class Credentials : Paybook {
     // Bool deleted
     open class func delete( _ session : Session?,id_user : String? ,id_credential: String, completionHandler: ((Bool?, PaybookError?) -> ())?){
         
-        let url = "https://sync.paybook.com/v1/credentials/\(id_credential)"
+        let url = "https://opendata-api.syncfy.com/v1/credentials/\(id_credential)"
         var data = [String: AnyObject]()
         
         if session == nil && id_user == nil{
@@ -311,7 +311,7 @@ open class Credentials : Paybook {
      */
     open class func get(_ session: Session?,id_user: String?, completionHandler: (([Credentials]?, PaybookError?) -> ())?){
         
-        let url = "https://sync.paybook.com/v1/credentials"
+        let url = "https://opendata-api.syncfy.com/v1/credentials"
         var data = [String: AnyObject]()
         
         if session == nil && id_user == nil{

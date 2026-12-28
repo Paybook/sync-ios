@@ -58,7 +58,7 @@ open class Attachments : Paybook {
     
     open class func get_count( _ session : Session?,id_user : String? , completionHandler: ((Int?, PaybookError?) -> ())?){
         
-        let url = "https://sync.paybook.com/v1/attachments/count"
+        let url = "https://opendata-api.syncfy.com/v1/attachments/count"
         var data = [String: AnyObject]()
         
         if session == nil && id_user == nil{
@@ -130,7 +130,7 @@ open class Attachments : Paybook {
     open class func get(_ session: Session?,id_user: String?, completionHandler: (([Attachments]?, PaybookError?) -> ())?){
         
         
-        let url = "https://sync.paybook.com/v1/attachments"
+        let url = "https://opendata-api.syncfy.com/v1/attachments"
         var data = [String: AnyObject]()
         
         if session == nil && id_user == nil{
@@ -200,7 +200,7 @@ open class Attachments : Paybook {
     open class func get(_ session: Session?,id_user: String?,options: [String:AnyObject] ,completionHandler: (([Attachments]?, PaybookError?) -> ())?){
         
         
-        let url = "https://sync.paybook.com/v1/attachments"
+        let url = "https://opendata-api.syncfy.com/v1/attachments"
         var data = [String: AnyObject]()
         
         if session == nil && id_user == nil{
@@ -274,11 +274,8 @@ open class Attachments : Paybook {
     open class func get(_ session: Session?,id_user: String?, id_attachment: String ,completionHandler: ((NSDictionary?, PaybookError?) -> ())?){
         
         
-        let url = "https://sync.paybook.com/v1/attachments/\(id_attachment)"
+        let url = "https://opendata-api.syncfy.com/v1/attachments/\(id_attachment)"
         
-        var data = ["id_attachment": id_attachment,
-                    "token": ["token" : session!.token]
-        ] as [String : Any]
         if session == nil && id_user == nil{
             if completionHandler != nil {
                 completionHandler!(nil,PaybookError(code: 401, message: "Unauthorized", response: nil, status: false))
@@ -320,10 +317,7 @@ open class Attachments : Paybook {
     open class func get(_ session: Session?,id_user: String?, id_attachment: String, extra: Bool ,completionHandler: ((NSDictionary?, PaybookError?) -> ())?){
         
         
-        let url = "https://sync.paybook.com/v1/attachments/\(id_attachment)/extra"
-        var data = ["id_attachment": id_attachment,
-                    "token": ["token" : session!.token]
-                    ] as [String : Any]
+        let url = "https://opendata-api.syncfy.com/v1/attachments/\(id_attachment)/extra"
         
         if session == nil && id_user == nil{
             if completionHandler != nil {

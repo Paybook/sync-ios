@@ -40,7 +40,7 @@ open class Session: Paybook {
             "id_user" : id_user
         ]
         
-        let url = "https://sync.paybook.com/v1/sessions"
+        let url = "https://opendata-api.syncfy.com/v1/sessions"
         
         
         Paybook.call("POST", endpoint: url, parameters: data as [String : AnyObject]?,authenticate: nil, completionHandler: {
@@ -87,7 +87,7 @@ open class Session: Paybook {
         
         
         var authenticate : [String:String] = ["token": token]
-        let url = "https://sync.paybook.com/v1/sessions/\(token)"
+        let url = "https://opendata-api.syncfy.com/v1/sessions/\(token)"
         
         
         self.call("DELETE", endpoint: url, parameters: nil, authenticate: authenticate, completionHandler: {
@@ -137,7 +137,7 @@ open class Session: Paybook {
     open func validate(_ completionHandler: ((Bool?, PaybookError?) -> ())?) {//-> [User]?{
         
         var authenticate : [String:String] = ["token": token]
-        let url = "https://sync.paybook.com/v1/sessions/\(self.token!)/verify"
+        let url = "https://opendata-api.syncfy.com/v1/sessions/\(self.token!)/verify"
         
         
         Paybook.call("GET", endpoint: url, parameters: nil,authenticate: authenticate, completionHandler: {
